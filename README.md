@@ -50,4 +50,4 @@ cd android-player
 
 ## Лицензия
 
-MIT, см. LICENSE. Готовые виджеты содержат колонтитул Powered by SoundBlow.
+GNU General Public License v3.0, см. LICENSE. Готовые виджеты содержат колонтитул Powered by SoundBlow.
